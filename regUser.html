@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inicio de Sesión</title>
+
+    <link rel="shortcut icon" type="image" href="./image/person.png">
+    <link href="https://fonts.googleapis.com/css?family=Inter&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles1.css">
+
+    <!-- bootstrap  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+    
+   
+</head>
+<body>
+
+    <!-- Contenedor Encabezado -->
+    <div class="all-content">
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-md" id="navbar">
+            <!-- Brand -->
+            <a class="navbar-brand" href="#" id="logo"><img src="./image/logo1.png" alt="" width="300px"></a>
+          
+            <!-- Toggler/collapsibe Button -->
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+              <span><img src="./image/menu.png" alt="" width="30px"></span>
+            </button>
+          
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+                <!-- dropdown -->
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" id="navbardrop" data-toggle="dropdown">
+                     Categoria
+                    </a>
+                    <div class="dropdown-menu">
+                      <a href="buñuelo.html" class="dropdown-item">Buñuelos</a>
+                      <a href="#" class="dropdown-item">Panadería</a>
+                      <a href="#" class="dropdown-item">Pastelería</a>
+                      <a href="tortas.html" class="dropdown-item">Repostería</a>
+                      <a href="#" class="dropdown-item">Bebidas</a>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Galaria</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Nuestra Empresa</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Contacto</a>
+                </li>
+              </ul>
+            </div>
+            <div class="icons">
+                <img src="./image/pin_drop.png" alt="" width="20px">
+                <img src="./image/favorite_24dp.png" alt="" width="20px">
+                <img src="./image/shopping_cart.png" alt="" width="24px">
+            </div>
+          </nav>
+    </div>
+
+<body1>
+
+    <!-- Contenedor Principal -->
+    <div class="main-container">
+        <!-- Encabezado -->
+        <header class="header">
+            <div class="logo"></div>
+        </header>
+        
+        <!-- Sección de Inicio de Sesión -->
+        <section class="login-section">
+            <h1 class="login-title">Inicio de Sesión</h1>
+            <form class="login-form" action="#" method="post">
+                <!-- Usuario -->
+                <label for="username" class="login-label">Usuario</label>
+                <input type="text" id="username" name="username" class="login-input" placeholder="User" required />
+
+                <!-- Contraseña -->
+                <label for="password" class="login-label">Contraseña</label>
+                <input type="password" id="password" name="password" class="login-input" placeholder="**********" required />
+                
+                <!-- Botón de Envío -->
+                <button type="submit" class="login-button">Iniciar Sesión</button>
+            </form>
+        </section>
+
+        <!-- Fondo y Elementos de Estilo -->
+        <div class="background-elements">
+            <div class="background-shape shape1"></div>
+            <div class="background-shape shape2"></div>
+            <div class="background-shape shape3"></div>
+        </div>
+    </div>
+
+</body1>
+</body>
+</html>
